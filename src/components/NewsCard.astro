@@ -1,0 +1,18 @@
+---
+import type { NewsEntry } from '../lib/news';
+import { companyName, categories } from '../lib/companies';
+import { formatDate } from '../lib/news';
+interface Props { item: NewsEntry; showDate?: boolean; }
+const { item, showDate = false } = Astro.props;
+const d = item.data;
+---
+<div class="card">
+  <div class="meta">
+    <a class="badge company" href={`/companies/${d.company}/`}>{companyName(d.company)}</a>
+    <span class="badge">{categories[d.category]}</span>
+    {d.importance === 'high' && <span class="badge high">注目</span>}
+    {showDate && <span class="badge">{formatDate(d.date)}</span>}
+  </div>
+  <h3><a href={`/news/${item.id}/`}>{d.title}</a></h3>
+  <p>{d.summary}</p>
+</div>

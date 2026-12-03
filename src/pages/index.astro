@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import NewsList from '../components/NewsList.astro';
+import { getAllNews } from '../lib/news';
+import { companies } from '../lib/companies';
+const all = await getAllNews();
+const latest = all.slice(0, 60);
+const counts = Object.fromEntries(companies.map((c) => [c.id, all.filter((n) => n.data.company === c.id).length]));
+---
+<Base>
+  <h1>生成AI 最新ニュース</h1>
+  <div class="chips">
+    {companies.filter((c) => counts[c.id] > 0).map((c) => (
+      <a href={`/companies/${c.id}/`}>{c.name}<span class="n">{counts[c.id]}</span></a>
+    ))}
+  </div>
+  <NewsList items={latest} />
+  {all.length > latest.length && <p><a href="/archive/">すべての記事を見る（{all.length}件）</a></p>}
+</Base>

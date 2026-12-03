@@ -1,0 +1,46 @@
+---
+import '../styles/global.css';
+interface Props { title?: string; description?: string; }
+const siteName = 'AI News Watch';
+const { title, description = '主要AI企業の公式発表をもとに、生成AIの最新動向を毎日まとめています。' } = Astro.props;
+const fullTitle = title ? `${title} | ${siteName}` : `${siteName} - 生成AI最新ニュース`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title={siteName} href="/rss.xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+  </head>
+  <body>
+    <header class="site">
+      <div class="container">
+        <a class="logo" href="/">AI News Watch</a>
+        <nav>
+          <a href="/">最新</a>
+          <a href="/companies/">企業別</a>
+          <a href="/about/">このサイトについて</a>
+          <a href="/rss.xml">RSS</a>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <slot />
+    </main>
+    <footer class="site">
+      <div class="container">
+        各記事は公式発表を要約したものです。正確な情報は必ず出典リンク先をご確認ください。
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import NewsList from '../components/NewsList.astro';
+import { getAllNews } from '../lib/news';
+const all = await getAllNews();
+---
+<Base title="すべての記事">
+  <h1>すべての記事</h1>
+  <NewsList items={all} />
+</Base>

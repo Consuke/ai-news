@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getAllNews } from '../../lib/news';
+import { companies } from '../../lib/companies';
+const all = await getAllNews();
+---
+<Base title="企業別">
+  <h1>企業別</h1>
+  {companies.map((c) => {
+    const list = all.filter((n) => n.data.company === c.id);
+    return (
+      <div class="card">
+        <h3><a href={`/companies/${c.id}/`}>{c.name}</a></h3>
+        <p>{c.type === 'open' ? 'オープンモデル' : 'クラウドモデル'} ・ {list.length}件
+          {list[0] && <> ・ 最新: <a href={`/news/${list[0].id}/`}>{list[0].data.title}</a></>}
+        </p>
+      </div>
+    );
+  })}
+</Base>

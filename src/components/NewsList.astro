@@ -1,0 +1,14 @@
+---
+import type { NewsEntry } from '../lib/news';
+import { groupByDate, formatDate } from '../lib/news';
+import NewsCard from './NewsCard.astro';
+interface Props { items: NewsEntry[]; }
+const groups = groupByDate(Astro.props.items);
+---
+{groups.length === 0 && <p class="empty">まだ記事がありません。</p>}
+{groups.map(([, list]) => (
+  <section>
+    <h2 class="day">{formatDate(list[0].data.date)}</h2>
+    {list.map((item) => <NewsCard item={item} />)}
+  </section>
+))}

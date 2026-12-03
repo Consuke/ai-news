@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import NewsList from '../../components/NewsList.astro';
+import { getAllNews } from '../../lib/news';
+import { companies, type Company } from '../../lib/companies';
+
+export async function getStaticPaths() {
+  return companies.map((company) => ({ params: { company: company.id }, props: { company } }));
+}
+const { company } = Astro.props as { company: Company };
+const items = (await getAllNews()).filter((n) => n.data.company === company.id);
+---
+<Base title={company.name} description={`${company.name} の生成AI関連ニュース`}>
+  <h1>{company.name}</h1>
+  <p class="meta">
+    {company.sources.map((s) => <a class="badge" href={s.url} rel="noopener" target="_blank">{s.name}</a>)}
+  </p>
+  <NewsList items={items} />
+</Base>
