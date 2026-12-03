@@ -11,6 +11,8 @@
 
 ## 2. 調査
 - 各社の情報源（RSSがあればRSS優先）を確認し、**前回実行以降（目安: 直近48時間）** の発表を探す。
+- ページ取得は WebFetch を使う。WebFetch がホスト解決エラー（ENOTFOUND）等で失敗する場合は
+  `curl -sL -A 'Mozilla/5.0' <URL>` で取得してテキスト化する（環境の許可ホストは curl 経由で有効）。
 - 公式ページが取得できない場合は Web 検索で補う（`<会社名> announces` / 公式X / Hugging Face の新規リポジトリなど）。
   ただし**記事の出典は必ず公式の一次情報**（公式ブログ・リリースノート・公式ドキュメント・公式HFリポジトリ）にする。
   報道記事しか無い場合は掲載しない（または公式発表が出るまで待つ）。
@@ -32,7 +34,7 @@
 
 ## 4. 記事の書式
 - パス: `src/content/news/YYYY-MM-DD-<company>-<slug>.md`
-  - 日付は公式発表日（JST）。`<company>` は `data/sources.json` の id。`<slug>` は英小文字・数字・ハイフン。
+  - 日付は公式発表日を**日本時間に換算した日付**（RSSの pubDate や記事の公開時刻から換算。時刻が不明なら公式記載の日付）。`<company>` は `data/sources.json` の id。`<slug>` は英小文字・数字・ハイフン。
 - frontmatter（スキーマは `src/content.config.ts`）:
 
 ```markdown

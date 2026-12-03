@@ -1,5 +1,97 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": null,
-  "items": []
+  "lastRun": "2026-12-04T07:50:00+09:00",
+  "items": [
+    {
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "company": "amazon",
+      "date": "2026-12-02",
+      "status": "published",
+      "article": "2026-12-02-amazon-ergo-open-weights"
+    },
+    {
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "company": "amazon",
+      "date": "2026-12-02",
+      "status": "published",
+      "article": "2026-12-02-amazon-ergo-open-weights"
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+      "company": "anthropic",
+      "date": "2026-12-02",
+      "status": "published",
+      "article": "2026-12-02-anthropic-claude-on-premises-aws"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "company": "anthropic",
+      "date": "2026-12-01",
+      "status": "published",
+      "article": "2026-12-02-anthropic-claude-on-premises-aws"
+    },
+    {
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "company": "openai",
+      "date": "2026-12-02",
+      "status": "published",
+      "article": "2026-12-02-openai-aws-reinvent-partnership"
+    },
+    {
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "company": "openai",
+      "date": "2026-12-02",
+      "status": "published",
+      "article": "2026-12-02-openai-dots-plus-worldwide"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "company": "google",
+      "date": "2026-12-04",
+      "status": "published",
+      "article": "2026-12-04-google-gemini-api-mid-conversation-instructions"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-30-2026",
+      "company": "anthropic",
+      "date": "2026-11-30",
+      "status": "published",
+      "article": "2026-11-30-anthropic-claude-sonnet-4-5-retired"
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "company": "amazon",
+      "date": "2026-12-01",
+      "status": "skipped",
+      "reason": "re:Invent まとめ記事。個別発表（Ergo, Claude on-prem）を記事化済み"
+    },
+    {
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "company": "openai",
+      "date": "2026-12-02",
+      "status": "skipped",
+      "reason": "業界共同声明。生成AIの製品・モデル更新ではない"
+    },
+    {
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "company": "anthropic",
+      "date": "2026-12-02",
+      "status": "skipped",
+      "reason": "業界共同声明。生成AIの製品・モデル更新ではない"
+    },
+    {
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "company": "openai",
+      "date": "2026-12-03",
+      "status": "skipped",
+      "reason": "オピニオン記事"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "company": "google",
+      "date": "2026-12-04",
+      "status": "skipped",
+      "reason": "月次まとめ記事"
+    }
+  ]
 }

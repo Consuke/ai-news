@@ -2,95 +2,205 @@
   "$comment": "監視対象の会社と情報源。id は記事 frontmatter の company に使う。URL が移転していたら更新すること。",
   "companies": [
     {
-      "id": "openai", "name": "OpenAI", "type": "cloud",
+      "id": "openai",
+      "name": "OpenAI",
+      "type": "cloud",
       "sources": [
-        { "name": "News", "url": "https://openai.com/news/", "rss": "https://openai.com/news/rss.xml" },
-        { "name": "API Changelog", "url": "https://platform.openai.com/docs/changelog" }
+        {
+          "name": "News",
+          "url": "https://openai.com/news/",
+          "rss": "https://openai.com/news/rss.xml"
+        },
+        {
+          "name": "API Changelog",
+          "url": "https://platform.openai.com/docs/changelog"
+        }
       ]
     },
     {
-      "id": "anthropic", "name": "Anthropic", "type": "cloud",
+      "id": "anthropic",
+      "name": "Anthropic",
+      "type": "cloud",
       "sources": [
-        { "name": "News", "url": "https://www.anthropic.com/news" },
-        { "name": "Release Notes", "url": "https://docs.claude.com/en/release-notes/overview" }
+        {
+          "name": "News",
+          "url": "https://www.anthropic.com/news"
+        },
+        {
+          "name": "Release Notes",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        }
       ]
     },
     {
-      "id": "google", "name": "Google", "type": "cloud",
+      "id": "google",
+      "name": "Google",
+      "type": "cloud",
       "sources": [
-        { "name": "Google AI Blog", "url": "https://blog.google/technology/ai/", "rss": "https://blog.google/technology/ai/rss/" },
-        { "name": "Google DeepMind Blog", "url": "https://deepmind.google/discover/blog/" },
-        { "name": "Google Developers Blog", "url": "https://developers.googleblog.com/" }
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/technology/ai/",
+          "rss": "https://blog.google/technology/ai/rss/"
+        },
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/discover/blog/"
+        },
+        {
+          "name": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/"
+        }
       ]
     },
     {
-      "id": "microsoft", "name": "Microsoft", "type": "cloud",
+      "id": "microsoft",
+      "name": "Microsoft",
+      "type": "cloud",
       "sources": [
-        { "name": "Official Microsoft Blog (AI)", "url": "https://blogs.microsoft.com/blog/tag/ai/" },
-        { "name": "Azure Blog", "url": "https://azure.microsoft.com/en-us/blog/" },
-        { "name": "Microsoft Source", "url": "https://news.microsoft.com/source/" }
+        {
+          "name": "Official Microsoft Blog (AI)",
+          "url": "https://blogs.microsoft.com/blog/tag/ai/"
+        },
+        {
+          "name": "Azure Blog",
+          "url": "https://azure.microsoft.com/en-us/blog/"
+        },
+        {
+          "name": "Microsoft Source",
+          "url": "https://news.microsoft.com/source/"
+        }
       ]
     },
     {
-      "id": "amazon", "name": "Amazon / AWS", "type": "cloud",
+      "id": "amazon",
+      "name": "Amazon / AWS",
+      "type": "cloud",
       "sources": [
-        { "name": "About Amazon (AWS)", "url": "https://www.aboutamazon.com/news/aws" },
-        { "name": "AWS Machine Learning Blog", "url": "https://aws.amazon.com/blogs/machine-learning/", "rss": "https://aws.amazon.com/blogs/machine-learning/feed/" },
-        { "name": "What's New with AWS", "url": "https://aws.amazon.com/new/" }
+        {
+          "name": "About Amazon (AWS)",
+          "url": "https://www.aboutamazon.com/news/aws"
+        },
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/",
+          "rss": "https://aws.amazon.com/blogs/machine-learning/feed/"
+        },
+        {
+          "name": "What's New with AWS",
+          "url": "https://aws.amazon.com/new/"
+        }
       ]
     },
     {
-      "id": "meta", "name": "Meta", "type": "open",
+      "id": "meta",
+      "name": "Meta",
+      "type": "open",
       "sources": [
-        { "name": "Meta AI Blog", "url": "https://ai.meta.com/blog/" }
+        {
+          "name": "Meta AI Blog",
+          "url": "https://ai.meta.com/blog/"
+        }
       ]
     },
     {
-      "id": "qwen", "name": "Qwen (Alibaba)", "type": "open",
+      "id": "qwen",
+      "name": "Qwen (Alibaba)",
+      "type": "open",
       "sources": [
-        { "name": "Qwen Blog", "url": "https://qwenlm.github.io/blog/" },
-        { "name": "Qwen Research", "url": "https://qwen.ai/research" },
-        { "name": "Hugging Face", "url": "https://huggingface.co/Qwen" }
+        {
+          "name": "Qwen Blog",
+          "url": "https://qwenlm.github.io/blog/"
+        },
+        {
+          "name": "Qwen Research",
+          "url": "https://qwen.ai/research"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Qwen"
+        }
       ]
     },
     {
-      "id": "moonshot", "name": "Moonshot AI (Kimi)", "type": "open",
+      "id": "moonshot",
+      "name": "Moonshot AI (Kimi)",
+      "type": "open",
       "sources": [
-        { "name": "Kimi", "url": "https://www.kimi.com/" },
-        { "name": "Moonshot Platform", "url": "https://platform.moonshot.ai/" },
-        { "name": "Hugging Face", "url": "https://huggingface.co/moonshotai" }
+        {
+          "name": "Kimi",
+          "url": "https://www.kimi.com/"
+        },
+        {
+          "name": "Moonshot Platform",
+          "url": "https://platform.moonshot.ai/"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/moonshotai"
+        }
       ]
     },
     {
-      "id": "deepseek", "name": "DeepSeek", "type": "open",
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "type": "open",
       "sources": [
-        { "name": "API Docs News", "url": "https://api-docs.deepseek.com/" },
-        { "name": "Hugging Face", "url": "https://huggingface.co/deepseek-ai" }
+        {
+          "name": "API Docs News",
+          "url": "https://api-docs.deepseek.com/"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/deepseek-ai"
+        }
       ]
     },
     {
-      "id": "mistral", "name": "Mistral AI", "type": "open",
+      "id": "mistral",
+      "name": "Mistral AI",
+      "type": "open",
       "sources": [
-        { "name": "News", "url": "https://mistral.ai/news" }
+        {
+          "name": "News",
+          "url": "https://mistral.ai/news"
+        }
       ]
     },
     {
-      "id": "xai", "name": "xAI", "type": "cloud",
+      "id": "xai",
+      "name": "xAI",
+      "type": "cloud",
       "sources": [
-        { "name": "News", "url": "https://x.ai/news" }
+        {
+          "name": "News",
+          "url": "https://x.ai/news"
+        }
       ]
     },
     {
-      "id": "zhipu", "name": "Zhipu AI (Z.ai)", "type": "open",
+      "id": "zhipu",
+      "name": "Zhipu AI (Z.ai)",
+      "type": "open",
       "sources": [
-        { "name": "Z.ai Blog", "url": "https://z.ai/blog" },
-        { "name": "Hugging Face", "url": "https://huggingface.co/zai-org" }
+        {
+          "name": "Z.ai Blog",
+          "url": "https://z.ai/blog"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/zai-org"
+        }
       ]
     },
     {
-      "id": "nvidia", "name": "NVIDIA", "type": "open",
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "type": "open",
       "sources": [
-        { "name": "NVIDIA Blog (Generative AI)", "url": "https://blogs.nvidia.com/blog/category/generative-ai/" }
+        {
+          "name": "NVIDIA Blog (Generative AI)",
+          "url": "https://blogs.nvidia.com/blog/category/generative-ai/"
+        }
       ]
     }
   ]
