@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-04T07:50:00+09:00",
+  "lastRun": "2026-12-04T12:40:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -92,6 +92,62 @@
       "date": "2026-12-04",
       "status": "skipped",
       "reason": "月次まとめ記事"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "company": "qwen",
+      "date": "2026-12-03",
+      "status": "published",
+      "article": "2026-12-03-qwen-qwen4-35b-a3b"
+    },
+    {
+      "url": "https://mistral.ai/news/glm-5-4",
+      "company": "zhipu",
+      "date": "2026-12-02",
+      "status": "published",
+      "article": "2026-12-02-zhipu-glm-5-4-mistral-cloud"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-multimodal-embed",
+      "company": "mistral",
+      "date": "2026-11-30",
+      "status": "published",
+      "article": "2026-11-30-mistral-multimodal-embed-clipstral"
+    },
+    {
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "company": "openai",
+      "date": "2026-12-02",
+      "status": "published",
+      "article": "2026-12-02-openai-salesforce-partnership"
+    },
+    {
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "company": "openai",
+      "date": "2026-12-03",
+      "status": "skipped",
+      "reason": "アライメント評価手法の解説記事。製品・モデル・ポリシーの変更ではない"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-crash-dynamics",
+      "company": "mistral",
+      "date": "2026-12-03",
+      "status": "skipped",
+      "reason": "衝突解析向け物理基盤モデル。生成AIの主要動向としては対象外"
+    },
+    {
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+      "company": "mistral",
+      "date": "2026-12-01",
+      "status": "skipped",
+      "reason": "既存モデルの技術解説"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "company": "openai",
+      "date": "2026-12-03",
+      "status": "skipped",
+      "reason": "顧客事例"
     }
   ]
 }
