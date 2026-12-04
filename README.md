@@ -33,6 +33,6 @@ npm run check   # 検証 + ビルド
 | Build command | `npm run check` |
 | Build output directory | `dist` |
 | Production branch | `main` |
-| 環境変数（任意） | `SITE_URL` = 本番URL（例 `https://ai-news.pages.dev`） |
+| 環境変数（任意） | `SITE_URL` = 本番URL（例 `https://ai-news-45v.pages.dev`） |
 
 Node.js のバージョンは `.node-version` で指定しています。
