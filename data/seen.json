@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-04T12:40:00+09:00",
+  "lastRun": "2026-12-06T05:25:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -148,6 +148,41 @@
       "date": "2026-12-03",
       "status": "skipped",
       "reason": "顧客事例"
+    },
+    {
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "company": "anthropic",
+      "date": "2026-12-05",
+      "status": "published",
+      "article": "2026-12-05-anthropic-openai-joint-statement-cryptography"
+    },
+    {
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "company": "openai",
+      "date": "2026-12-05",
+      "status": "published",
+      "article": "2026-12-05-anthropic-openai-joint-statement-cryptography"
+    },
+    {
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "company": "openai",
+      "date": "2026-12-05",
+      "status": "skipped",
+      "reason": "カリフォルニア州政府との地域限定の契約"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "company": "openai",
+      "date": "2026-12-04",
+      "status": "skipped",
+      "reason": "顧客事例"
+    },
+    {
+      "url": "https://huggingface.co/microsoft/Sico-GUI-9B",
+      "company": "microsoft",
+      "date": "2026-12-04",
+      "status": "skipped",
+      "reason": "Qwen3.5ベースの研究用GUIエージェントモデル"
     }
   ]
 }
