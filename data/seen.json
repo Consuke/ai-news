@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-06T05:25:00+09:00",
+  "lastRun": "2026-12-07T05:30:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -183,6 +183,13 @@
       "date": "2026-12-04",
       "status": "skipped",
       "reason": "Qwen3.5ベースの研究用GUIエージェントモデル"
+    },
+    {
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "company": "anthropic",
+      "date": "2026-12-04",
+      "status": "published",
+      "article": "2026-12-04-anthropic-pretraining-loss-pacing-frontier"
     }
   ]
 }
