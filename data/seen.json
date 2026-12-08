@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-07T05:30:00+09:00",
+  "lastRun": "2026-12-09T05:35:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -190,6 +190,48 @@
       "date": "2026-12-04",
       "status": "published",
       "article": "2026-12-04-anthropic-pretraining-loss-pacing-frontier"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "company": "google",
+      "date": "2026-12-09",
+      "status": "published",
+      "article": "2026-12-09-google-nano-banana-3-search"
+    },
+    {
+      "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+      "company": "google",
+      "date": "2026-12-08",
+      "status": "published",
+      "article": "2026-12-08-google-medgemma-2-edge"
+    },
+    {
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "company": "google",
+      "date": "2026-12-08",
+      "status": "published",
+      "article": "2026-12-08-google-magenta-realtime-3"
+    },
+    {
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "company": "openai",
+      "date": "2026-12-08",
+      "status": "skipped",
+      "reason": "顧客企業との契約拡大"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "company": "openai",
+      "date": "2026-12-08",
+      "status": "skipped",
+      "reason": "顧客事例"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-8-2026",
+      "company": "anthropic",
+      "date": "2026-12-08",
+      "status": "skipped",
+      "reason": "Enterprise向け管理機能のGA・ベータ（小規模）"
     }
   ]
 }
