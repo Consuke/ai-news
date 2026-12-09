@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-09T05:35:00+09:00",
+  "lastRun": "2026-12-09T11:25:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -232,6 +232,20 @@
       "date": "2026-12-08",
       "status": "skipped",
       "reason": "Enterprise向け管理機能のGA・ベータ（小規模）"
+    },
+    {
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "company": "openai",
+      "date": "2026-12-09",
+      "status": "published",
+      "article": "2026-12-09-openai-codex-vulnerability-response-nemesiis"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "company": "amazon",
+      "date": "2026-12-09",
+      "status": "skipped",
+      "reason": "音声認識APIの小規模な機能追加"
     }
   ]
 }
