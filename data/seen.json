@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-09T11:25:00+09:00",
+  "lastRun": "2026-12-10T11:30:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -246,6 +246,55 @@
       "date": "2026-12-09",
       "status": "skipped",
       "reason": "音声認識APIの小規模な機能追加"
+    },
+    {
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "company": "openai",
+      "date": "2026-12-10",
+      "status": "published",
+      "article": "2026-12-10-openai-chatgpt-violence-interventions"
+    },
+    {
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "company": "openai",
+      "date": "2026-12-09",
+      "status": "published",
+      "article": "2026-12-09-openai-water-electricity-per-query"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "company": "google",
+      "date": "2026-12-10",
+      "status": "published",
+      "article": "2026-12-10-google-ai-ultra-third-party-coding-agents"
+    },
+    {
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "company": "openai",
+      "date": "2026-12-10",
+      "status": "skipped",
+      "reason": "顧客事例"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "company": "google",
+      "date": "2026-12-10",
+      "status": "skipped",
+      "reason": "地域限定の研究協力"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+      "company": "amazon",
+      "date": "2026-12-10",
+      "status": "skipped",
+      "reason": "re:Invent発表済み機能の決済事業者追加"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-9-2026",
+      "company": "anthropic",
+      "date": "2026-12-09",
+      "status": "skipped",
+      "reason": "Enterprise向け管理APIの小規模追加"
     }
   ]
 }
