@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-10T11:30:00+09:00",
+  "lastRun": "2026-12-11T05:25:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -293,6 +293,41 @@
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-9-2026",
       "company": "anthropic",
       "date": "2026-12-09",
+      "status": "skipped",
+      "reason": "Enterprise向け管理APIの小規模追加"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "company": "google",
+      "date": "2026-12-11",
+      "status": "published",
+      "article": "2026-12-11-google-synthid-detector-c2pa-verify-ai-api"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "company": "google",
+      "date": "2026-12-11",
+      "status": "skipped",
+      "reason": "ゲーム作成サービスの提供国拡大"
+    },
+    {
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "company": "openai",
+      "date": "2026-12-11",
+      "status": "skipped",
+      "reason": "地域投資（AI製品と無関係）"
+    },
+    {
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "company": "openai",
+      "date": "2026-12-10",
+      "status": "skipped",
+      "reason": "企業の社会貢献"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-10-2026",
+      "company": "anthropic",
+      "date": "2026-12-10",
       "status": "skipped",
       "reason": "Enterprise向け管理APIの小規模追加"
     }
