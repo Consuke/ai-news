@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-11T05:25:00+09:00",
+  "lastRun": "2026-12-12T05:30:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -330,6 +330,34 @@
       "date": "2026-12-10",
       "status": "skipped",
       "reason": "Enterprise向け管理APIの小規模追加"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "company": "openai",
+      "date": "2026-12-12",
+      "status": "published",
+      "article": "2026-12-12-openai-gpt-6-3-astra"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "company": "openai",
+      "date": "2026-12-11",
+      "status": "skipped",
+      "reason": "顧客事例"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "company": "amazon",
+      "date": "2026-12-12",
+      "status": "skipped",
+      "reason": "既存記事（2026-12-02 Claude on AWS）で掲載済み"
+    },
+    {
+      "url": "https://openai.com/policies/au-privacy-information",
+      "company": "openai",
+      "date": "2026-12-10",
+      "status": "skipped",
+      "reason": "地域限定の規約補足"
     }
   ]
 }
