@@ -28,10 +28,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       <div class="container">
         <a class="logo" href="/">AI News Watch</a>
         <nav>
-          <a href="/">最新</a>
           <a href="/companies/">企業別</a>
+          <a href="/archive/">アーカイブ</a>
           <a href="/about/">このサイトについて</a>
-          <a href="/rss.xml">RSS</a>
         </nav>
       </div>
     </header>
@@ -40,7 +39,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     </main>
     <footer class="site">
       <div class="container">
-        各記事は公式発表を要約したものです。正確な情報は必ず出典リンク先をご確認ください。
+        各記事は公式発表を要約したものです。正確な情報は出典リンク先をご確認ください。 ・ <a href="/rss.xml">RSS</a>
       </div>
     </footer>
   </body>

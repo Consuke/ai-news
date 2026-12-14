@@ -4,16 +4,20 @@ import { companies } from '../lib/companies';
 ---
 <Base title="このサイトについて">
   <h1>このサイトについて</h1>
-  <div class="card">
+  <div class="card" style="margin-bottom:3rem">
     <p>AI News Watch は、主要AI企業の公式サイト・公式ブログ・リリースノートを1日3回（日本時間 5:15 / 11:15 / 20:15）確認し、
     新モデルの発表や API・価格の変更など大きな更新があった場合にのみ記事を追加しています。</p>
-    <p>記事の収集と要約は AI（Claude）が自動で行っています。すべての記事に出典リンクを付けていますので、正確な内容は出典をご確認ください。</p>
+    <p style="margin-top:1rem">記事の収集と要約は AI（Claude）が自動で行っています。すべての記事に出典リンクを付けていますので、正確な内容は出典をご確認ください。</p>
   </div>
-  <h2 class="day">監視対象</h2>
-  {companies.map((c) => (
-    <div class="card">
-      <h3>{c.name}</h3>
-      <p class="meta">{c.sources.map((s) => <a class="badge" href={s.url} rel="noopener" target="_blank">{s.name}</a>)}</p>
-    </div>
-  ))}
+  <h2 class="day">監視している情報源</h2>
+  <div class="card">
+    <ul class="plain">
+      {companies.map((c) => (
+        <li>
+          {c.name}
+          <span class="sub meta">{c.sources.map((s) => <a href={s.url} rel="noopener" target="_blank">{s.name}</a>)}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
 </Base>
