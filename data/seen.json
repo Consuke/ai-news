@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-15T05:35:00+09:00",
+  "lastRun": "2026-12-15T11:30:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -414,6 +414,20 @@
       "date": "2026-12-15",
       "status": "skipped",
       "reason": "導入ガイド"
+    },
+    {
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "company": "openai",
+      "date": "2026-12-14",
+      "status": "published",
+      "article": "2026-12-14-openai-preserving-human-understanding"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/scenefields",
+      "company": "nvidia",
+      "date": "2026-12-13",
+      "status": "skipped",
+      "reason": "研究用の専門モデル"
     }
   ]
 }
