@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-15T11:30:00+09:00",
+  "lastRun": "2026-12-16T05:40:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -428,6 +428,69 @@
       "date": "2026-12-13",
       "status": "skipped",
       "reason": "研究用の専門モデル"
+    },
+    {
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "company": "openai",
+      "date": "2026-12-16",
+      "status": "published",
+      "article": "2026-12-16-openai-dynamic-weird-machine-programming"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "company": "google",
+      "date": "2026-12-16",
+      "status": "published",
+      "article": "2026-12-16-google-flow-agent-preview"
+    },
+    {
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "company": "openai",
+      "date": "2026-12-16",
+      "status": "skipped",
+      "reason": "個人見解のエッセイ"
+    },
+    {
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "company": "openai",
+      "date": "2026-12-15",
+      "status": "skipped",
+      "reason": "企業利用動向のレポート（新発表なし）"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "company": "google",
+      "date": "2026-12-16",
+      "status": "skipped",
+      "reason": "活用事例紹介"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-15-2026",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "status": "skipped",
+      "reason": "サンドボックス制限・Terraform更新（小規模な開発者向け変更）"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+      "company": "amazon",
+      "date": "2026-12-16",
+      "status": "skipped",
+      "reason": "小規模な機能追加"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "company": "amazon",
+      "date": "2026-12-16",
+      "status": "skipped",
+      "reason": "小規模な機能追加"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-NVFP4",
+      "company": "nvidia",
+      "date": "2026-12-15",
+      "status": "skipped",
+      "reason": "既存モデルの量子化版"
     }
   ]
 }
