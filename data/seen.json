@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-16T05:40:00+09:00",
+  "lastRun": "2026-12-17T05:40:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -491,6 +491,62 @@
       "date": "2026-12-15",
       "status": "skipped",
       "reason": "既存モデルの量子化版"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "company": "google",
+      "date": "2026-12-17",
+      "status": "published",
+      "article": "2026-12-17-google-gemini-titanium"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "status": "published",
+      "article": "2026-12-16-anthropic-sign-in-with-claude-rust-sdk"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "status": "published",
+      "article": "2026-12-16-anthropic-sign-in-with-claude-rust-sdk"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "company": "openai",
+      "date": "2026-12-16",
+      "status": "skipped",
+      "reason": "顧客事例"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "company": "openai",
+      "date": "2026-12-16",
+      "status": "skipped",
+      "reason": "顧客事例"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "company": "amazon",
+      "date": "2026-12-17",
+      "status": "skipped",
+      "reason": "顧客事例"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "company": "amazon",
+      "date": "2026-12-16",
+      "status": "skipped",
+      "reason": "顧客事例"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "company": "amazon",
+      "date": "2026-12-17",
+      "status": "skipped",
+      "reason": "解説記事"
     }
   ]
 }
