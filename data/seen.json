@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-17T05:40:00+09:00",
+  "lastRun": "2026-12-18T05:45:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -547,6 +547,69 @@
       "date": "2026-12-17",
       "status": "skipped",
       "reason": "解説記事"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "company": "mistral",
+      "date": "2026-12-17",
+      "status": "published",
+      "article": "2026-12-17-mistral-mistral-5-nano-flash"
+    },
+    {
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "company": "mistral",
+      "date": "2026-12-17",
+      "status": "published",
+      "article": "2026-12-17-mistral-mistral-5-nano-flash"
+    },
+    {
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "company": "mistral",
+      "date": "2026-12-17",
+      "status": "published",
+      "article": "2026-12-17-mistral-mistral-5-nano-flash"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "company": "google",
+      "date": "2026-12-18",
+      "status": "published",
+      "article": "2026-12-18-google-embeddinggemma-biomedicine"
+    },
+    {
+      "url": "https://openai.com/index/global-post-election-report",
+      "company": "openai",
+      "date": "2026-12-18",
+      "status": "skipped",
+      "reason": "選挙関連の活動報告（新発表なし）"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "company": "openai",
+      "date": "2026-12-17",
+      "status": "skipped",
+      "reason": "顧客事例"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "company": "google",
+      "date": "2026-12-18",
+      "status": "skipped",
+      "reason": "AI以外の製品アプリ"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-17-2026",
+      "company": "anthropic",
+      "date": "2026-12-17",
+      "status": "skipped",
+      "reason": "EFS再販のベータ（小規模な企業向け変更）"
+    },
+    {
+      "url": "https://huggingface.co/google/gmr-v4",
+      "company": "google",
+      "date": "2026-12-16",
+      "status": "skipped",
+      "reason": "頭部3Dトラッキング用の小型モデル"
     }
   ]
 }
