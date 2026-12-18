@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-18T05:45:00+09:00",
+  "lastRun": "2026-12-19T05:45:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -610,6 +610,55 @@
       "date": "2026-12-16",
       "status": "skipped",
       "reason": "頭部3Dトラッキング用の小型モデル"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "company": "openai",
+      "date": "2026-12-18",
+      "status": "published",
+      "article": "2026-12-18-openai-gpt-live-1-2"
+    },
+    {
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "company": "openai",
+      "date": "2026-12-18",
+      "status": "published",
+      "article": "2026-12-18-openai-human-oversight-ai-research"
+    },
+    {
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "company": "openai",
+      "date": "2026-12-18",
+      "status": "skipped",
+      "reason": "開発の裏側を紹介する技術ブログ"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "company": "google",
+      "date": "2026-12-19",
+      "status": "skipped",
+      "reason": "年間振り返り"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "company": "amazon",
+      "date": "2026-12-19",
+      "status": "skipped",
+      "reason": "既存モデルの提供先拡大"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "company": "amazon",
+      "date": "2026-12-19",
+      "status": "skipped",
+      "reason": "小規模な機能追加"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-18-2026",
+      "company": "anthropic",
+      "date": "2026-12-18",
+      "status": "skipped",
+      "reason": "TLS証明書の変更（運用上の告知）"
     }
   ]
 }
