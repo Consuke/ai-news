@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-19T05:45:00+09:00",
+  "lastRun": "2026-12-19T11:25:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -659,6 +659,20 @@
       "date": "2026-12-18",
       "status": "skipped",
       "reason": "TLS証明書の変更（運用上の告知）"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "company": "nvidia",
+      "date": "2026-12-18",
+      "status": "published",
+      "article": "2026-12-18-nvidia-nemotron-labs-cascade-3"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-18-2026-mcp-images",
+      "company": "anthropic",
+      "date": "2026-12-18",
+      "status": "skipped",
+      "reason": "MCPツールの画像受け取り（小規模なAPI機能のベータ）"
     }
   ]
 }
