@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-19T11:25:00+09:00",
+  "lastRun": "2026-12-22T06:00:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -673,6 +673,76 @@
       "date": "2026-12-18",
       "status": "skipped",
       "reason": "MCPツールの画像受け取り（小規模なAPI機能のベータ）"
+    },
+    {
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "company": "anthropic",
+      "date": "2026-12-22",
+      "status": "published",
+      "article": "2026-12-22-anthropic-claude-opus-5-6-sonnet-5-6"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-21-2026",
+      "company": "anthropic",
+      "date": "2026-12-22",
+      "status": "published",
+      "article": "2026-12-22-anthropic-claude-opus-5-6-sonnet-5-6"
+    },
+    {
+      "url": "https://openai.com/index/voyager",
+      "company": "openai",
+      "date": "2026-12-21",
+      "status": "published",
+      "article": "2026-12-21-openai-voyager-gpt-ada"
+    },
+    {
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "company": "openai",
+      "date": "2026-12-21",
+      "status": "published",
+      "article": "2026-12-21-openai-voyager-gpt-ada"
+    },
+    {
+      "url": "https://openai.com/index/next-generation-game-development",
+      "company": "openai",
+      "date": "2026-12-21",
+      "status": "published",
+      "article": "2026-12-21-openai-voyager-gpt-ada"
+    },
+    {
+      "url": "https://www.anthropic.com/conjectures",
+      "company": "anthropic",
+      "date": "2026-12-18",
+      "status": "published",
+      "article": "2026-12-18-anthropic-claude-conjectures"
+    },
+    {
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "company": "anthropic",
+      "date": "2026-12-22",
+      "status": "published",
+      "article": "2026-12-22-anthropic-constitution-v2-alignment-reports"
+    },
+    {
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "company": "anthropic",
+      "date": "2026-12-22",
+      "status": "published",
+      "article": "2026-12-22-anthropic-constitution-v2-alignment-reports"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "company": "amazon",
+      "date": "2026-12-22",
+      "status": "skipped",
+      "reason": "Claude Opus 5.6/Sonnet 5.6の記事で掲載済み"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+      "company": "amazon",
+      "date": "2026-12-22",
+      "status": "skipped",
+      "reason": "顧客事例"
     }
   ]
 }
