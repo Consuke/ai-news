@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-22T06:00:00+09:00",
+  "lastRun": "2026-12-22T11:35:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -750,6 +750,48 @@
       "date": "2026-12-19",
       "status": "published",
       "article": "2026-12-19-anthropic-expanding-safeguards-ai-research"
+    },
+    {
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "company": "anthropic",
+      "date": "2026-12-11",
+      "status": "published",
+      "article": "2026-12-11-anthropic-risk-report-updates"
+    },
+    {
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "status": "published",
+      "article": "2026-12-16-anthropic-disrupting-russia-recruitment"
+    },
+    {
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "company": "anthropic",
+      "date": "2026-12-17",
+      "status": "skipped",
+      "reason": "研究プレビュー段階の規格への参加企業の拡大"
+    },
+    {
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "status": "skipped",
+      "reason": "立法向けの政策提言"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "company": "google",
+      "date": "2026-12-22",
+      "status": "skipped",
+      "reason": "使い方のまとめ記事"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "company": "amazon",
+      "date": "2026-12-22",
+      "status": "skipped",
+      "reason": "小規模な機能追加"
     }
   ]
 }
