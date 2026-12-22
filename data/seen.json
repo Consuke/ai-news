@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-22T11:35:00+09:00",
+  "lastRun": "2026-12-23T05:45:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -792,6 +792,62 @@
       "date": "2026-12-22",
       "status": "skipped",
       "reason": "小規模な機能追加"
+    },
+    {
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "company": "openai",
+      "date": "2026-12-22",
+      "status": "published",
+      "article": "2026-12-22-openai-safety-cases-update"
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "company": "openai",
+      "date": "2026-12-23",
+      "status": "published",
+      "article": "2026-12-23-openai-chatgpt-financial-services-update"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "company": "mistral",
+      "date": "2026-12-22",
+      "status": "published",
+      "article": "2026-12-22-mistral-discovery"
+    },
+    {
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "company": "openai",
+      "date": "2026-12-22",
+      "status": "skipped",
+      "reason": "地域の拠点開設"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "company": "nvidia",
+      "date": "2026-12-20",
+      "status": "skipped",
+      "reason": "研究用の小型モデル"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "company": "amazon",
+      "date": "2026-12-23",
+      "status": "skipped",
+      "reason": "顧客事例"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "company": "amazon",
+      "date": "2026-12-23",
+      "status": "skipped",
+      "reason": "導入ガイド"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-22-2026",
+      "company": "anthropic",
+      "date": "2026-12-22",
+      "status": "skipped",
+      "reason": "利用レポートの仕様変更など小規模な変更"
     }
   ]
 }
