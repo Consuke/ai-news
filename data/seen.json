@@ -1,6 +1,6 @@
 {
   "$comment": "掲載済み・検討済みの情報源URL。重複掲載を防ぐため、記事化した/しないと判断したURLを追記する。",
-  "lastRun": "2026-12-23T05:45:00+09:00",
+  "lastRun": "2026-12-24T11:30:00+09:00",
   "items": [
     {
       "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -848,6 +848,34 @@
       "date": "2026-12-22",
       "status": "skipped",
       "reason": "利用レポートの仕様変更など小規模な変更"
+    },
+    {
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "company": "openai",
+      "date": "2026-12-23",
+      "status": "published",
+      "article": "2026-12-23-openai-eim1-agent-behavior-study"
+    },
+    {
+      "url": "https://openai.com/index/animating-worlds",
+      "company": "openai",
+      "date": "2026-12-23",
+      "status": "skipped",
+      "reason": "GPT-Adaの作例紹介（Voyager記事で掲載済み）"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "company": "amazon",
+      "date": "2026-12-24",
+      "status": "skipped",
+      "reason": "小規模な機能追加"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "company": "amazon",
+      "date": "2026-12-24",
+      "status": "skipped",
+      "reason": "顧客事例"
     }
   ]
 }
